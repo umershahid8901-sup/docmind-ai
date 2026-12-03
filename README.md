@@ -4,7 +4,7 @@ DocMind AI is a full-stack document question-answering application. Upload PDF, 
 
 **Repository:** https://github.com/umershahid8901-sup/docmind-ai
 
-**Complete source code:** The original project is included in `DocMind.AI-main.zip` in this repository. Download and extract it to access the frontend and backend directories.
+**Source files:** Add the extracted `backend/` and `frontend/` folders from the original project archive to this repository. The project documentation and dependency/configuration templates are already prepared here.
 
 ## Features
 
@@ -49,12 +49,12 @@ DocMind AI is a full-stack document question-answering application. Upload PDF, 
 
 ### 1. Get the source
 
-Download `DocMind.AI-main.zip` from this repository and extract it. The `backend/` and `frontend/` folders are inside the extracted `DocMind.AI-main/` directory.
+Extract the original `DocMind.AI-main.zip` archive on your computer, then upload its `backend/` and `frontend/` folders to the root of this repository using GitHub's **Add file → Upload files** option.
 
 ### 2. Start the backend
 
 ```bash
-cd DocMind.AI-main/backend
+cd backend
 python -m venv .venv
 ```
 
@@ -82,7 +82,7 @@ uvicorn app.main:app --reload --host 127.0.0.1 --port 8000
 Open a second terminal:
 
 ```bash
-cd DocMind.AI-main/frontend
+cd frontend
 npm install
 npm run dev
 ```
@@ -117,10 +117,11 @@ See `backend/.env.example` for defaults.
 
 ## Project structure
 
-The source archive contains:
+The original project source is organized as:
 
 ```text
-DocMind.AI-main/
+
+backend/
 ├── backend/
 │   ├── app/
 │   │   ├── api/endpoints/
