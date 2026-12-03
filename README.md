@@ -4,7 +4,7 @@ DocMind AI is a full-stack document question-answering application. Upload PDF, 
 
 **Repository:** https://github.com/umershahid8901-sup/docmind-ai
 
-**Source files:** Add the extracted `backend/` and `frontend/` folders from the original project archive to this repository. The project documentation and dependency/configuration templates are already prepared here.
+**Source files:** The backend and frontend application source, sample documents, and deployment configuration are included in this repository.
 
 ## Features
 
@@ -49,7 +49,7 @@ DocMind AI is a full-stack document question-answering application. Upload PDF, 
 
 ### 1. Get the source
 
-Extract the original `DocMind.AI-main.zip` archive on your computer, then upload its `backend/` and `frontend/` folders to the root of this repository using GitHub's **Add file → Upload files** option.
+Clone this repository. The complete application source is already organized under `backend/app/` and `frontend/src/`.
 
 ### 2. Start the backend
 
