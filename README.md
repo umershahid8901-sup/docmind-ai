@@ -117,11 +117,10 @@ See `backend/.env.example` for defaults.
 
 ## Project structure
 
-The original project source is organized as:
+After uploading the source folders, the repository should contain:
 
 ```text
-
-backend/
+docmind-ai/
 ├── backend/
 │   ├── app/
 │   │   ├── api/endpoints/
