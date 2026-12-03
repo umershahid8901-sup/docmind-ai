@@ -1,0 +1,9 @@
+.git
+.venv
+venv
+node_modules
+frontend/node_modules
+backend/chroma_db
+backend/uploaded_documents
+*.pyc
+__pycache__
