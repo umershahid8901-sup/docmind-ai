@@ -1,0 +1,21 @@
+====================================================================
+DOCMIND AI DEVELOPMENT GUIDE & BEST PRACTICES
+====================================================================
+
+1. System Architecture Overview
+DocMind AI is a production-grade Retrieval-Augmented Generation (RAG) assistant.
+The system follows a strict document-grounded strategy:
+Document Upload -> Text Extraction -> Chunking -> Vector Storage (ChromaDB) -> Semantic Retrieval -> Context Injection -> LLM Answer.
+
+2. Chunking & Vector Search Parameters
+- Recommended Chunk Size: 500 characters
+- Chunk Overlap: 50 characters
+- Default Similarity Metric: Cosine Similarity
+- Threshold Cutoff: 0.35
+- Top-K Retrieval: 4 chunks per query.
+
+3. Anti-Hallucination Guardrails
+The system prompt enforces zero hallucination:
+"Answer the user's question only using the provided context. Do not invent facts."
+If similarity scores fall below 0.35 or no context exists, the system MUST return the standard fallback response:
+"I couldn't find a reliable answer to this question in your current knowledge base. Please upload a relevant document or ask a question related to the available documents."

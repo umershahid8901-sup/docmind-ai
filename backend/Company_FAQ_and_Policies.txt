@@ -1,0 +1,12 @@
+====================================================================
+DOCMIND ENTERPRISE FAQ AND COMPLIANCE POLICIES
+====================================================================
+
+Q: How is data stored?
+A: Documents are stored locally in the uploaded_documents directory, and embeddings are stored in ChromaDB vector database.
+
+Q: Is API key required?
+A: No, if no OpenAI API Key is provided, DocMind AI seamlessly uses local SentenceTransformers (all-MiniLM-L6-v2) for embeddings and direct context synthesis.
+
+Q: What is the file size limit?
+A: Maximum document size per file is 25 MB.

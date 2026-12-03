@@ -1,0 +1,10 @@
+====================================================================
+INTERNSHIP & AI CAPSTONE PROJECT DELIVERABLES GUIDE
+====================================================================
+
+Project Deliverables Required:
+1. Deployed React + Vite Frontend UI.
+2. Deployed Python FastAPI Backend API with ChromaDB integration.
+3. RAG Pipeline demonstrating Upload -> Extraction -> Chunking -> Vector DB -> Retrieval -> Citation.
+4. Comprehensive README.md with 20 sections and AI_USAGE.md.
+5. Evaluation Table with 10 test scenarios.

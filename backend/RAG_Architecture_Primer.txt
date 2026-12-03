@@ -1,0 +1,11 @@
+====================================================================
+RETRIEVAL-AUGMENTED GENERATION (RAG) PRIMER
+====================================================================
+
+RAG optimizes the output of a large language model by referencing an authoritative knowledge base outside its training data before generating a response.
+
+Key Advantages of RAG:
+1. Prevents LLM Hallucinations: Grounds answers in real-time uploaded documents.
+2. Source Transparency: Every generated claim includes clickable document name, page number, and relevance percentage.
+3. Easy Data Updates: Deleting a document instantly removes its vectors from ChromaDB without needing LLM retraining.
+4. Data Privacy: Enterprise documents stay in local vector storage.
